@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" 
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+            crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Spotify</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body class="flex flex-col justify-center items-center mb-32 bg-black">
+
+    <!-- Header -->
+    <section class="flex flex-col items-center justify-center mt-14 mb-8 text-white">
+        <i class="fa-brands fa-spotify mt-6 mb-4 text-4xl text-white"></i>
+        <h1 class="font-[Lato] font-bold text-5xl">Welcome Back</h1>
+    </section>
+
+    <!-- Form -->
+    <section class="mb-6 min-h-8 flex flex-col text-white">
+        <h3 class="mb-1 text-left font-[Lato] font-semibold">Email or Username</h3>
+        <input type="text" id="email-username" class="mx-auto max-w-3xl p-1.5 mb-4 bg-black rounded-sm border border-gray-400 text-2xl">
+        <button type="submit" class="mb-4 p-1.5 bg-green-500 hover:bg-green-400 cursor-pointer text-black font-semibold rounded-2xl text-lg hover:scale-105 transition delay-50 duration-300 ease-in-out">Continue</button>
+        <h3 class="text-center font-[Lato] font-semibold text-xl">or</h3>
+    </section>
+
+    <!-- Card Login Method -->
+    <section class="flex flex-col justify-center min-h-8 text-center text-white">
+        <a href="#" class="mb-4 mx-auto p-2 min-w-sm rounded-2xl border border-white cursor-pointer text-lg hover:scale-105 hover:font-semibold transition delay-50 duration-150 ease-in-out"> 
+            <i class="fa-solid fa-mobile"></i>
+            <span class="mx-2">Continue with Phone Number</span> 
+        </a>
+        <a href="#" class="mb-4 mx-auto p-2 min-w-sm rounded-2xl border border-white cursor-pointer text-lg hover:scale-105 hover:font-semibold transition delay-50 duration-150 ease-in-out"> 
+            <i class="fa-brands fa-google"></i>
+            <span class="mx-2">Continue with Google</span>
+        </a>
+        <a href="#" class="mb-4 mx-auto p-2 min-w-sm rounded-2xl border border-white cursor-pointer text-lg hover:scale-105 hover:font-semibold transition delay-50 duration-150 ease-in-out"> 
+            <i class="fa-brands fa-facebook"></i>
+            <span class="mx-2">Continue with Facebook</span> 
+        </a>
+        <a href="#" class="-mb-4 mx-auto p-2 min-w-sm rounded-2xl border border-gray-300 cursor-pointer text-lg hover:scale-105 hover:font-semibold transition delay-50 duration-150 ease-in-out"> 
+            <i class="fa-brands fa-apple"></i>
+            <span class="mx-2">Continue with Apple</span>
+        </a>
+    </section>
+</body>
+</html>
+<!-- npx tailwindcss -i ./input.css -o ./output.css --watch -->
